@@ -4,7 +4,7 @@
 
 # Hi 👋, I'm Gurwinder Parhar
 
-### Front-End Developer | Technical Content Writer
+### Full Stack Developer
 
 </div>
 
