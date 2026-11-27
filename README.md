@@ -14,7 +14,7 @@
 
 Full Stack Developer with 3+ years of experience building responsive React front ends, Node.js and Express REST APIs, and PostgreSQL-backed dashboards. I focus on reusable component design, role-based access, data visualization, and business workflow systems.
 
-- 🏢 Full Stack Developer & MIS Executive at Dinero FoodWorks / Century Private Limited
+- 🏢 Full Stack Developer & MIS Executive
 - 🎓 BCA, Guru Nanak Dev University (GNDU)
 - 📍 Punjab, India
 
